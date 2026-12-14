@@ -81,69 +81,69 @@ Everything profiled for Massive (formerly Polygon.io) is published on APIs.io ra
 - [Polygon.io Forex API](https://apis.io/apis/massive-com/polygonio-forex-api/) — Real-time and historical FX prices for 1,000+ currency pairs via REST and WebSocket.
 - [Polygon.io Crypto API](https://apis.io/apis/massive-com/polygonio-crypto-api/) — Aggregates, trades, snapshots, level-2 books, and L2 streaming for crypto pairs across major exchanges.
 - [Polygon.io Futures API](https://apis.io/apis/massive-com/polygonio-futures-api/) — Real-time and historical futures market data including aggregates, trades, quotes, and snapshots.
-- [Massive (formerly Polygon.io) Benzinga API](https://apis.io/apis/massive-com/massive-com-benzinga-api/) — The benzinga API from Massive (formerly Polygon.io) — 9 operation(s) for benzinga.
-- [Massive (formerly Polygon.io) Crypto:aggregates API](https://apis.io/apis/massive-com/massive-com-crypto-aggregates-api/) — The crypto:aggregates API from Massive (formerly Polygon.io) — 7 operation(s) for crypto:aggregates.
-- [Massive (formerly Polygon.io) Crypto:last:trade API](https://apis.io/apis/massive-com/massive-com-crypto-last-trade-api/) — The crypto:last:trade API from Massive (formerly Polygon.io) — 1 operation(s) for crypto:last:trade.
-- [Massive (formerly Polygon.io) Crypto:open Close API](https://apis.io/apis/massive-com/massive-com-crypto-open-close-api/) — The crypto:open-close API from Massive (formerly Polygon.io) — 1 operation(s) for crypto:open-close.
-- [Massive (formerly Polygon.io) Crypto:snapshot API](https://apis.io/apis/massive-com/massive-com-crypto-snapshot-api/) — The crypto:snapshot API from Massive (formerly Polygon.io) — 4 operation(s) for crypto:snapshot.
-- [Massive (formerly Polygon.io) Crypto:trades API](https://apis.io/apis/massive-com/massive-com-crypto-trades-api/) — The crypto:trades API from Massive (formerly Polygon.io) — 2 operation(s) for crypto:trades.
-- [Massive (formerly Polygon.io) Etfglobal API](https://apis.io/apis/massive-com/massive-com-etfglobal-api/) — The etfglobal API from Massive (formerly Polygon.io) — 5 operation(s) for etfglobal.
-- [Massive (formerly Polygon.io) Fable API](https://apis.io/apis/massive-com/massive-com-fable-api/) — The fable API from Massive (formerly Polygon.io) — 2 operation(s) for fable.
-- [Massive (formerly Polygon.io) Fed API](https://apis.io/apis/massive-com/massive-com-fed-api/) — The fed API from Massive (formerly Polygon.io) — 4 operation(s) for fed.
-- [Massive (formerly Polygon.io) Financials API](https://apis.io/apis/massive-com/massive-com-financials-api/) — The financials API from Massive (formerly Polygon.io) — 4 operation(s) for financials.
-- [Massive (formerly Polygon.io) Futures:aggregates API](https://apis.io/apis/massive-com/massive-com-futures-aggregates-api/) — The futures:aggregates API from Massive (formerly Polygon.io) — 1 operation(s) for futures:aggregates.
-- [Massive (formerly Polygon.io) Fx:aggregates API](https://apis.io/apis/massive-com/massive-com-fx-aggregates-api/) — The fx:aggregates API from Massive (formerly Polygon.io) — 7 operation(s) for fx:aggregates.
-- [Massive (formerly Polygon.io) Fx:conversion API](https://apis.io/apis/massive-com/massive-com-fx-conversion-api/) — The fx:conversion API from Massive (formerly Polygon.io) — 1 operation(s) for fx:conversion.
-- [Massive (formerly Polygon.io) Fx:last:quote API](https://apis.io/apis/massive-com/massive-com-fx-last-quote-api/) — The fx:last:quote API from Massive (formerly Polygon.io) — 1 operation(s) for fx:last:quote.
-- [Massive (formerly Polygon.io) Fx:quotes API](https://apis.io/apis/massive-com/massive-com-fx-quotes-api/) — The fx:quotes API from Massive (formerly Polygon.io) — 1 operation(s) for fx:quotes.
-- [Massive (formerly Polygon.io) Fx:snapshot API](https://apis.io/apis/massive-com/massive-com-fx-snapshot-api/) — The fx:snapshot API from Massive (formerly Polygon.io) — 3 operation(s) for fx:snapshot.
-- [Massive (formerly Polygon.io) Fx:trades API](https://apis.io/apis/massive-com/massive-com-fx-trades-api/) — The fx:trades API from Massive (formerly Polygon.io) — 1 operation(s) for fx:trades.
-- [Massive (formerly Polygon.io) Global Crypto API](https://apis.io/apis/massive-com/massive-com-global-crypto-api/) — The global_crypto API from Massive (formerly Polygon.io) — 1 operation(s) for global_crypto.
-- [Massive (formerly Polygon.io) Global Forex API](https://apis.io/apis/massive-com/massive-com-global-forex-api/) — The global_forex API from Massive (formerly Polygon.io) — 1 operation(s) for global_forex.
-- [Massive (formerly Polygon.io) Indices:aggregates API](https://apis.io/apis/massive-com/massive-com-indices-aggregates-api/) — The indices:aggregates API from Massive (formerly Polygon.io) — 6 operation(s) for indices:aggregates.
-- [Massive (formerly Polygon.io) Indices:snapshot API](https://apis.io/apis/massive-com/massive-com-indices-snapshot-api/) — The indices:snapshot API from Massive (formerly Polygon.io) — 1 operation(s) for indices:snapshot.
 - [Massive (formerly Polygon.io) Markets API](https://apis.io/apis/massive-com/massive-com-markets-api/) — Markets, exchanges, holidays, and status.
 - [Massive (formerly Polygon.io) News API](https://apis.io/apis/massive-com/massive-com-news-api/) — Ticker news.
-- [Massive (formerly Polygon.io) Options:aggregates API](https://apis.io/apis/massive-com/massive-com-options-aggregates-api/) — The options:aggregates API from Massive (formerly Polygon.io) — 6 operation(s) for options:aggregates.
-- [Massive (formerly Polygon.io) Options:last:trade API](https://apis.io/apis/massive-com/massive-com-options-last-trade-api/) — The options:last:trade API from Massive (formerly Polygon.io) — 1 operation(s) for options:last:trade.
-- [Massive (formerly Polygon.io) Options:open Close API](https://apis.io/apis/massive-com/massive-com-options-open-close-api/) — The options:open-close API from Massive (formerly Polygon.io) — 1 operation(s) for options:open-close.
-- [Massive (formerly Polygon.io) Options:quotes API](https://apis.io/apis/massive-com/massive-com-options-quotes-api/) — The options:quotes API from Massive (formerly Polygon.io) — 1 operation(s) for options:quotes.
-- [Massive (formerly Polygon.io) Options:snapshot API](https://apis.io/apis/massive-com/massive-com-options-snapshot-api/) — The options:snapshot API from Massive (formerly Polygon.io) — 2 operation(s) for options:snapshot.
-- [Massive (formerly Polygon.io) Options:trades API](https://apis.io/apis/massive-com/massive-com-options-trades-api/) — The options:trades API from Massive (formerly Polygon.io) — 1 operation(s) for options:trades.
-- [Massive (formerly Polygon.io) Reference API](https://apis.io/apis/massive-com/massive-com-reference-api/) — Reference API
-- [Massive (formerly Polygon.io) Reference:conditions API](https://apis.io/apis/massive-com/massive-com-reference-conditions-api/) — The reference:conditions API from Massive (formerly Polygon.io) — 1 operation(s) for reference:conditions.
-- [Massive (formerly Polygon.io) Reference:dividends API](https://apis.io/apis/massive-com/massive-com-reference-dividends-api/) — The reference:dividends API from Massive (formerly Polygon.io) — 1 operation(s) for reference:dividends.
-- [Massive (formerly Polygon.io) Reference:exchanges API](https://apis.io/apis/massive-com/massive-com-reference-exchanges-api/) — The reference:exchanges API from Massive (formerly Polygon.io) — 1 operation(s) for reference:exchanges.
-- [Massive (formerly Polygon.io) Reference:news API](https://apis.io/apis/massive-com/massive-com-reference-news-api/) — The reference:news API from Massive (formerly Polygon.io) — 1 operation(s) for reference:news.
-- [Massive (formerly Polygon.io) Reference:options:contract API](https://apis.io/apis/massive-com/massive-com-reference-options-contract-api/) — The reference:options:contract API from Massive (formerly Polygon.io) — 1 operation(s) for reference:options:contract.
-- [Massive (formerly Polygon.io) Reference:options:contracts:list API](https://apis.io/apis/massive-com/massive-com-reference-options-contracts-list-api/) — The reference:options:contracts:list API from Massive (formerly Polygon.io) — 1 operation(s) for reference:options:contracts:list.
-- [Massive (formerly Polygon.io) Reference:related:companies API](https://apis.io/apis/massive-com/massive-com-reference-related-companies-api/) — The reference:related:companies API from Massive (formerly Polygon.io) — 1 operation(s) for reference:related:companies.
-- [Massive (formerly Polygon.io) Reference:sec:filing API](https://apis.io/apis/massive-com/massive-com-reference-sec-filing-api/) — The reference:sec:filing API from Massive (formerly Polygon.io) — 1 operation(s) for reference:sec:filing.
-- [Massive (formerly Polygon.io) Reference:sec:filing:file API](https://apis.io/apis/massive-com/massive-com-reference-sec-filing-file-api/) — The reference:sec:filing:file API from Massive (formerly Polygon.io) — 1 operation(s) for reference:sec:filing:file.
-- [Massive (formerly Polygon.io) Reference:sec:filing:files API](https://apis.io/apis/massive-com/massive-com-reference-sec-filing-files-api/) — The reference:sec:filing:files API from Massive (formerly Polygon.io) — 1 operation(s) for reference:sec:filing:files.
-- [Massive (formerly Polygon.io) Reference:sec:filings API](https://apis.io/apis/massive-com/massive-com-reference-sec-filings-api/) — The reference:sec:filings API from Massive (formerly Polygon.io) — 1 operation(s) for reference:sec:filings.
-- [Massive (formerly Polygon.io) Reference:stocks API](https://apis.io/apis/massive-com/massive-com-reference-stocks-api/) — The reference:stocks API from Massive (formerly Polygon.io) — 2 operation(s) for reference:stocks.
-- [Massive (formerly Polygon.io) Reference:stocks:ipos API](https://apis.io/apis/massive-com/massive-com-reference-stocks-ipos-api/) — The reference:stocks:ipos API from Massive (formerly Polygon.io) — 1 operation(s) for reference:stocks:ipos.
-- [Massive (formerly Polygon.io) Reference:stocks:market API](https://apis.io/apis/massive-com/massive-com-reference-stocks-market-api/) — The reference:stocks:market API from Massive (formerly Polygon.io) — 2 operation(s) for reference:stocks:market.
-- [Massive (formerly Polygon.io) Reference:tickers:get API](https://apis.io/apis/massive-com/massive-com-reference-tickers-get-api/) — The reference:tickers:get API from Massive (formerly Polygon.io) — 2 operation(s) for reference:tickers:get.
-- [Massive (formerly Polygon.io) Reference:tickers:list API](https://apis.io/apis/massive-com/massive-com-reference-tickers-list-api/) — The reference:tickers:list API from Massive (formerly Polygon.io) — 1 operation(s) for reference:tickers:list.
-- [Massive (formerly Polygon.io) Reference:tickers:types API](https://apis.io/apis/massive-com/massive-com-reference-tickers-types-api/) — The reference:tickers:types API from Massive (formerly Polygon.io) — 1 operation(s) for reference:tickers:types.
-- [Massive (formerly Polygon.io) Snapshot API](https://apis.io/apis/massive-com/massive-com-snapshot-api/) — The Snapshot API from Massive (formerly Polygon.io) — 1 operation(s) for snapshot.
-- [Massive (formerly Polygon.io) Stocks:aggregates API](https://apis.io/apis/massive-com/massive-com-stocks-aggregates-api/) — The stocks:aggregates API from Massive (formerly Polygon.io) — 7 operation(s) for stocks:aggregates.
-- [Massive (formerly Polygon.io) Stocks:last:quote API](https://apis.io/apis/massive-com/massive-com-stocks-last-quote-api/) — The stocks:last:quote API from Massive (formerly Polygon.io) — 1 operation(s) for stocks:last:quote.
-- [Massive (formerly Polygon.io) Stocks:last:trade API](https://apis.io/apis/massive-com/massive-com-stocks-last-trade-api/) — The stocks:last:trade API from Massive (formerly Polygon.io) — 1 operation(s) for stocks:last:trade.
-- [Massive (formerly Polygon.io) Stocks:open Close API](https://apis.io/apis/massive-com/massive-com-stocks-open-close-api/) — The stocks:open-close API from Massive (formerly Polygon.io) — 2 operation(s) for stocks:open-close.
-- [Massive (formerly Polygon.io) Stocks:quotes API](https://apis.io/apis/massive-com/massive-com-stocks-quotes-api/) — The stocks:quotes API from Massive (formerly Polygon.io) — 2 operation(s) for stocks:quotes.
-- [Massive (formerly Polygon.io) Stocks:snapshot API](https://apis.io/apis/massive-com/massive-com-stocks-snapshot-api/) — The stocks:snapshot API from Massive (formerly Polygon.io) — 3 operation(s) for stocks:snapshot.
-- [Massive (formerly Polygon.io) Stocks:trades API](https://apis.io/apis/massive-com/massive-com-stocks-trades-api/) — The stocks:trades API from Massive (formerly Polygon.io) — 2 operation(s) for stocks:trades.
 - [Massive (formerly Polygon.io) Summaries API](https://apis.io/apis/massive-com/massive-com-summaries-api/) — The Summaries API from Massive (formerly Polygon.io) — 1 operation(s) for summaries.
 - [Massive (formerly Polygon.io) Tickers API](https://apis.io/apis/massive-com/massive-com-tickers-api/) — Ticker reference and metadata.
-- [Massive (formerly Polygon.io) Tmx API](https://apis.io/apis/massive-com/massive-com-tmx-api/) — The tmx API from Massive (formerly Polygon.io) — 1 operation(s) for tmx.
-- [Massive (formerly Polygon.io) Us Futures API](https://apis.io/apis/massive-com/massive-com-us-futures-api/) — The us_futures API from Massive (formerly Polygon.io) — 8 operation(s) for us_futures.
-- [Massive (formerly Polygon.io) Us Options API](https://apis.io/apis/massive-com/massive-com-us-options-api/) — The us_options API from Massive (formerly Polygon.io) — 3 operation(s) for us_options.
-- [Massive (formerly Polygon.io) Us Stocks All API](https://apis.io/apis/massive-com/massive-com-us-stocks-all-api/) — The us_stocks_all API from Massive (formerly Polygon.io) — 2 operation(s) for us_stocks_all.
-- [Massive (formerly Polygon.io) Us Stocks Reference API](https://apis.io/apis/massive-com/massive-com-us-stocks-reference-api/) — The us_stocks_reference API from Massive (formerly Polygon.io) — 3 operation(s) for us_stocks_reference.
+- [Massive (formerly Polygon.io) Benzinga API](https://apis.io/apis/massive-com/massive-com-benzinga-api/) — The benzinga API from Massive (formerly Polygon.io), for benzinga.
 - [Massive (formerly Polygon.io) Corporate Actions API](https://apis.io/apis/massive-com/massive-com-corporate-actions-api/) — Stock splits and dividends.
+- [Massive (formerly Polygon.io) Crypto:aggregates API](https://apis.io/apis/massive-com/massive-com-crypto-aggregates-api/) — The crypto:aggregates API from Massive (formerly Polygon.io), for crypto:aggregates.
+- [Massive (formerly Polygon.io) Crypto:last:trade API](https://apis.io/apis/massive-com/massive-com-crypto-last-trade-api/) — The crypto:last:trade API from Massive (formerly Polygon.io), for crypto:last:trade.
+- [Massive (formerly Polygon.io) Crypto:open Close API](https://apis.io/apis/massive-com/massive-com-crypto-open-close-api/) — The crypto:open-close API from Massive (formerly Polygon.io), for crypto:open-close.
+- [Massive (formerly Polygon.io) Crypto:snapshot API](https://apis.io/apis/massive-com/massive-com-crypto-snapshot-api/) — The crypto:snapshot API from Massive (formerly Polygon.io), for crypto:snapshot.
+- [Massive (formerly Polygon.io) Crypto:trades API](https://apis.io/apis/massive-com/massive-com-crypto-trades-api/) — The crypto:trades API from Massive (formerly Polygon.io), for crypto:trades.
+- [Massive (formerly Polygon.io) Etfglobal API](https://apis.io/apis/massive-com/massive-com-etfglobal-api/) — The etfglobal API from Massive (formerly Polygon.io), for etfglobal.
+- [Massive (formerly Polygon.io) Fable API](https://apis.io/apis/massive-com/massive-com-fable-api/) — The fable API from Massive (formerly Polygon.io), for fable.
+- [Massive (formerly Polygon.io) Fed API](https://apis.io/apis/massive-com/massive-com-fed-api/) — The fed API from Massive (formerly Polygon.io), for fed.
+- [Massive (formerly Polygon.io) Financials API](https://apis.io/apis/massive-com/massive-com-financials-api/) — The Financials API from Massive (formerly Polygon.io), for financials.
+- [Massive (formerly Polygon.io) Futures:aggregates API](https://apis.io/apis/massive-com/massive-com-futures-aggregates-api/) — The futures:aggregates API from Massive (formerly Polygon.io), for futures:aggregates.
+- [Massive (formerly Polygon.io) Fx:aggregates API](https://apis.io/apis/massive-com/massive-com-fx-aggregates-api/) — The fx:aggregates API from Massive (formerly Polygon.io), for fx:aggregates.
+- [Massive (formerly Polygon.io) Fx:conversion API](https://apis.io/apis/massive-com/massive-com-fx-conversion-api/) — The fx:conversion API from Massive (formerly Polygon.io), for fx:conversion.
+- [Massive (formerly Polygon.io) Fx:last:quote API](https://apis.io/apis/massive-com/massive-com-fx-last-quote-api/) — The fx:last:quote API from Massive (formerly Polygon.io), for fx:last:quote.
+- [Massive (formerly Polygon.io) Fx:quotes API](https://apis.io/apis/massive-com/massive-com-fx-quotes-api/) — The fx:quotes API from Massive (formerly Polygon.io), for fx:quotes.
+- [Massive (formerly Polygon.io) Fx:snapshot API](https://apis.io/apis/massive-com/massive-com-fx-snapshot-api/) — The fx:snapshot API from Massive (formerly Polygon.io), for fx:snapshot.
+- [Massive (formerly Polygon.io) Fx:trades API](https://apis.io/apis/massive-com/massive-com-fx-trades-api/) — The fx:trades API from Massive (formerly Polygon.io), for fx:trades.
+- [Massive (formerly Polygon.io) Global Crypto API](https://apis.io/apis/massive-com/massive-com-global-crypto-api/) — The global_crypto API from Massive (formerly Polygon.io), for global_crypto.
+- [Massive (formerly Polygon.io) Global Forex API](https://apis.io/apis/massive-com/massive-com-global-forex-api/) — The global_forex API from Massive (formerly Polygon.io), for global_forex.
+- [Massive (formerly Polygon.io) Indices:aggregates API](https://apis.io/apis/massive-com/massive-com-indices-aggregates-api/) — The indices:aggregates API from Massive (formerly Polygon.io), for indices:aggregates.
+- [Massive (formerly Polygon.io) Indices:snapshot API](https://apis.io/apis/massive-com/massive-com-indices-snapshot-api/) — The indices:snapshot API from Massive (formerly Polygon.io), for indices:snapshot.
+- [Massive (formerly Polygon.io) Options:aggregates API](https://apis.io/apis/massive-com/massive-com-options-aggregates-api/) — The options:aggregates API from Massive (formerly Polygon.io), for options:aggregates.
+- [Massive (formerly Polygon.io) Options:last:trade API](https://apis.io/apis/massive-com/massive-com-options-last-trade-api/) — The options:last:trade API from Massive (formerly Polygon.io), for options:last:trade.
+- [Massive (formerly Polygon.io) Options:open Close API](https://apis.io/apis/massive-com/massive-com-options-open-close-api/) — The options:open-close API from Massive (formerly Polygon.io), for options:open-close.
+- [Massive (formerly Polygon.io) Options:quotes API](https://apis.io/apis/massive-com/massive-com-options-quotes-api/) — The options:quotes API from Massive (formerly Polygon.io), for options:quotes.
+- [Massive (formerly Polygon.io) Options:snapshot API](https://apis.io/apis/massive-com/massive-com-options-snapshot-api/) — The options:snapshot API from Massive (formerly Polygon.io), for options:snapshot.
+- [Massive (formerly Polygon.io) Options:trades API](https://apis.io/apis/massive-com/massive-com-options-trades-api/) — The options:trades API from Massive (formerly Polygon.io), for options:trades.
+- [Massive (formerly Polygon.io) Reference API](https://apis.io/apis/massive-com/massive-com-reference-api/) — Reference API
+- [Massive (formerly Polygon.io) Reference:conditions API](https://apis.io/apis/massive-com/massive-com-reference-conditions-api/) — The reference:conditions API from Massive (formerly Polygon.io), for reference:conditions.
+- [Massive (formerly Polygon.io) Reference:dividends API](https://apis.io/apis/massive-com/massive-com-reference-dividends-api/) — The reference:dividends API from Massive (formerly Polygon.io), for reference:dividends.
+- [Massive (formerly Polygon.io) Reference:exchanges API](https://apis.io/apis/massive-com/massive-com-reference-exchanges-api/) — The reference:exchanges API from Massive (formerly Polygon.io), for reference:exchanges.
+- [Massive (formerly Polygon.io) Reference:news API](https://apis.io/apis/massive-com/massive-com-reference-news-api/) — The reference:news API from Massive (formerly Polygon.io), for reference:news.
+- [Massive (formerly Polygon.io) Reference:options:contract API](https://apis.io/apis/massive-com/massive-com-reference-options-contract-api/) — The reference:options:contract API from Massive (formerly Polygon.io), for reference:options:contract.
+- [Massive (formerly Polygon.io) Reference:options:contracts:list API](https://apis.io/apis/massive-com/massive-com-reference-options-contracts-list-api/) — The reference:options:contracts:list API from Massive (formerly Polygon.io), for reference:options:contracts:list.
+- [Massive (formerly Polygon.io) Reference:related:companies API](https://apis.io/apis/massive-com/massive-com-reference-related-companies-api/) — The reference:related:companies API from Massive (formerly Polygon.io), for reference:related:companies.
+- [Massive (formerly Polygon.io) Reference:sec:filing API](https://apis.io/apis/massive-com/massive-com-reference-sec-filing-api/) — The reference:sec:filing API from Massive (formerly Polygon.io), for reference:sec:filing.
+- [Massive (formerly Polygon.io) Reference:sec:filing:file API](https://apis.io/apis/massive-com/massive-com-reference-sec-filing-file-api/) — The reference:sec:filing:file API from Massive (formerly Polygon.io), for reference:sec:filing:file.
+- [Massive (formerly Polygon.io) Reference:sec:filing:files API](https://apis.io/apis/massive-com/massive-com-reference-sec-filing-files-api/) — The reference:sec:filing:files API from Massive (formerly Polygon.io), for reference:sec:filing:files.
+- [Massive (formerly Polygon.io) Reference:sec:filings API](https://apis.io/apis/massive-com/massive-com-reference-sec-filings-api/) — The reference:sec:filings API from Massive (formerly Polygon.io), for reference:sec:filings.
+- [Massive (formerly Polygon.io) Reference:stocks API](https://apis.io/apis/massive-com/massive-com-reference-stocks-api/) — The reference:stocks API from Massive (formerly Polygon.io), for reference:stocks.
+- [Massive (formerly Polygon.io) Reference:stocks:ipos API](https://apis.io/apis/massive-com/massive-com-reference-stocks-ipos-api/) — The reference:stocks:ipos API from Massive (formerly Polygon.io), for reference:stocks:ipos.
+- [Massive (formerly Polygon.io) Reference:stocks:market API](https://apis.io/apis/massive-com/massive-com-reference-stocks-market-api/) — The reference:stocks:market API from Massive (formerly Polygon.io), for reference:stocks:market.
+- [Massive (formerly Polygon.io) Reference:tickers:get API](https://apis.io/apis/massive-com/massive-com-reference-tickers-get-api/) — The reference:tickers:get API from Massive (formerly Polygon.io), for reference:tickers:get.
+- [Massive (formerly Polygon.io) Reference:tickers:list API](https://apis.io/apis/massive-com/massive-com-reference-tickers-list-api/) — The reference:tickers:list API from Massive (formerly Polygon.io), for reference:tickers:list.
+- [Massive (formerly Polygon.io) Reference:tickers:types API](https://apis.io/apis/massive-com/massive-com-reference-tickers-types-api/) — The reference:tickers:types API from Massive (formerly Polygon.io), for reference:tickers:types.
+- [Massive (formerly Polygon.io) Snapshot API](https://apis.io/apis/massive-com/massive-com-snapshot-api/) — The Snapshot API from Massive (formerly Polygon.io), for snapshot.
+- [Massive (formerly Polygon.io) Stocks:aggregates API](https://apis.io/apis/massive-com/massive-com-stocks-aggregates-api/) — The stocks:aggregates API from Massive (formerly Polygon.io), for stocks:aggregates.
+- [Massive (formerly Polygon.io) Stocks:last:quote API](https://apis.io/apis/massive-com/massive-com-stocks-last-quote-api/) — The stocks:last:quote API from Massive (formerly Polygon.io), for stocks:last:quote.
+- [Massive (formerly Polygon.io) Stocks:last:trade API](https://apis.io/apis/massive-com/massive-com-stocks-last-trade-api/) — The stocks:last:trade API from Massive (formerly Polygon.io), for stocks:last:trade.
+- [Massive (formerly Polygon.io) Stocks:open Close API](https://apis.io/apis/massive-com/massive-com-stocks-open-close-api/) — The stocks:open-close API from Massive (formerly Polygon.io), for stocks:open-close.
+- [Massive (formerly Polygon.io) Stocks:quotes API](https://apis.io/apis/massive-com/massive-com-stocks-quotes-api/) — The stocks:quotes API from Massive (formerly Polygon.io), for stocks:quotes.
+- [Massive (formerly Polygon.io) Stocks:snapshot API](https://apis.io/apis/massive-com/massive-com-stocks-snapshot-api/) — The stocks:snapshot API from Massive (formerly Polygon.io), for stocks:snapshot.
+- [Massive (formerly Polygon.io) Stocks:trades API](https://apis.io/apis/massive-com/massive-com-stocks-trades-api/) — The stocks:trades API from Massive (formerly Polygon.io), for stocks:trades.
+- [Massive (formerly Polygon.io) Tmx API](https://apis.io/apis/massive-com/massive-com-tmx-api/) — The tmx API from Massive (formerly Polygon.io), for tmx.
+- [Massive (formerly Polygon.io) Us Futures API](https://apis.io/apis/massive-com/massive-com-us-futures-api/) — The us_futures API from Massive (formerly Polygon.io), for us_futures.
+- [Massive (formerly Polygon.io) Us Options API](https://apis.io/apis/massive-com/massive-com-us-options-api/) — The us_options API from Massive (formerly Polygon.io), for us_options.
+- [Massive (formerly Polygon.io) Us Stocks All API](https://apis.io/apis/massive-com/massive-com-us-stocks-all-api/) — The us_stocks_all API from Massive (formerly Polygon.io), for us_stocks_all.
+- [Massive (formerly Polygon.io) Us Stocks Reference API](https://apis.io/apis/massive-com/massive-com-us-stocks-reference-api/) — The us_stocks_reference API from Massive (formerly Polygon.io), for us_stocks_reference.
 
 ### Published properties
 
@@ -216,10 +216,12 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Polygon Agentic Access](https://apis.io/agentic-access/massive-com/polygon-agentic-access/)
 
-#### JSON Schema (5)
+#### JSON Schema (7)
 
 The data models the API reads and writes.
 
+- [DividendsResponse](https://apis.io/schemas/massive-com/massive-com-dividends-response/)
+- [StockSplitsResponse](https://apis.io/schemas/massive-com/massive-com-stock-splits-response/)
 - [Polygon Aggregate Bar](https://apis.io/schemas/massive-com/polygon-aggregate-bar/)
 - [Polygon Options Contract](https://apis.io/schemas/massive-com/polygon-options-contract/)
 - [Polygon NBBO Quote Tick](https://apis.io/schemas/massive-com/polygon-quote/)
@@ -234,10 +236,11 @@ Data models expressed in JSON Structure.
 - [Polygon Options Contract Structure](https://apis.io/json-structure/massive-com/polygon-options-contract-structure/)
 - [Polygon Ticker Structure](https://apis.io/json-structure/massive-com/polygon-ticker-structure/)
 
-#### JSON-LD (1)
+#### JSON-LD (2)
 
 Linked-data contexts for the provider's vocabulary.
 
+- [Massive Com Context](https://apis.io/jsonld/massive-com/massive-com-context/)
 - [Polygon Context](https://apis.io/jsonld/massive-com/polygon-context/)
 
 #### Examples (5)
@@ -285,45 +288,48 @@ Postman and Open Collection request collections.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Massive Com Benzinga Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-benzinga-api-phrasing-overlay/)
-- [Massive Com Corporate Actions Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-corporate-actions-api-phrasing-overlay/)
-- [Massive Com Crypto Aggregates Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-crypto-aggregates-api-phrasing-overlay/)
-- [Massive Com Crypto Last Trade Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-crypto-last-trade-api-phrasing-overlay/)
-- [Massive Com Crypto Open Close Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-crypto-open-close-api-phrasing-overlay/)
-- [Massive Com Crypto Snapshot Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-crypto-snapshot-api-phrasing-overlay/)
-- [Massive Com Crypto Trades Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-crypto-trades-api-phrasing-overlay/)
-- [Massive Com Etfglobal Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-etfglobal-api-phrasing-overlay/)
-- [Massive Com Fable Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-fable-api-phrasing-overlay/)
-- [Massive Com Fed Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-fed-api-phrasing-overlay/)
-- [Massive Com Financials Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-financials-api-phrasing-overlay/)
-- [Massive Com Futures Aggregates Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-futures-aggregates-api-phrasing-overlay/)
-- [Massive Com Fx Aggregates Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-fx-aggregates-api-phrasing-overlay/)
-- [Massive Com Fx Conversion Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-fx-conversion-api-phrasing-overlay/)
-- [Massive Com Fx Last Quote Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-fx-last-quote-api-phrasing-overlay/)
-- [Massive Com Fx Quotes Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-fx-quotes-api-phrasing-overlay/)
-- [Massive Com Fx Snapshot Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-fx-snapshot-api-phrasing-overlay/)
-- [Massive Com Fx Trades Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-fx-trades-api-phrasing-overlay/)
-- [Massive Com Global Crypto Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-global-crypto-api-phrasing-overlay/)
-- [Massive Com Global Forex Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-global-forex-api-phrasing-overlay/)
-- [Massive Com Indices Aggregates Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-indices-aggregates-api-phrasing-overlay/)
-- [Massive Com Indices Snapshot Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-indices-snapshot-api-phrasing-overlay/)
-- [Massive Com Markets Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-markets-api-phrasing-overlay/)
-- [Massive Com News Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-news-api-phrasing-overlay/)
-- [Massive Com Options Aggregates Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-options-aggregates-api-phrasing-overlay/)
+- [Massive (formerly Polygon.io) Benzinga Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-benzinga-api-phrasing-overlay/)
+- [Massive (formerly Polygon.io) Corporate Actions Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-corporate-actions-api-phrasing-overlay/)
+- [Massive (formerly Polygon.io) Crypto Aggregates Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-crypto-aggregates-api-phrasing-overlay/)
+- [Massive (formerly Polygon.io) Crypto Last Trade Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-crypto-last-trade-api-phrasing-overlay/)
+- [Massive (formerly Polygon.io) Crypto Open Close Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-crypto-open-close-api-phrasing-overlay/)
+- [Massive (formerly Polygon.io) Crypto Snapshot Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-crypto-snapshot-api-phrasing-overlay/)
+- [Massive (formerly Polygon.io) Crypto Trades Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-crypto-trades-api-phrasing-overlay/)
+- [Massive (formerly Polygon.io) Etfglobal Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-etfglobal-api-phrasing-overlay/)
+- [Massive (formerly Polygon.io) Fable Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-fable-api-phrasing-overlay/)
+- [Massive (formerly Polygon.io) Fed Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-fed-api-phrasing-overlay/)
+- [Massive (formerly Polygon.io) Financials Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-financials-api-phrasing-overlay/)
+- [Massive (formerly Polygon.io) Futures Aggregates Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-futures-aggregates-api-phrasing-overlay/)
+- [Massive (formerly Polygon.io) Fx Aggregates Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-fx-aggregates-api-phrasing-overlay/)
+- [Massive (formerly Polygon.io) Fx Conversion Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-fx-conversion-api-phrasing-overlay/)
+- [Massive (formerly Polygon.io) Fx Last Quote Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-fx-last-quote-api-phrasing-overlay/)
+- [Massive (formerly Polygon.io) Fx Quotes Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-fx-quotes-api-phrasing-overlay/)
+- [Massive (formerly Polygon.io) Fx Snapshot Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-fx-snapshot-api-phrasing-overlay/)
+- [Massive (formerly Polygon.io) Fx Trades Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-fx-trades-api-phrasing-overlay/)
+- [Massive (formerly Polygon.io) Global Crypto Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-global-crypto-api-phrasing-overlay/)
+- [Massive (formerly Polygon.io) Global Forex Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-global-forex-api-phrasing-overlay/)
+- [Massive (formerly Polygon.io) Indices Aggregates Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-indices-aggregates-api-phrasing-overlay/)
+- [Massive (formerly Polygon.io) Indices Snapshot Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-indices-snapshot-api-phrasing-overlay/)
+- [Massive (formerly Polygon.io) Markets Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-markets-api-phrasing-overlay/)
+- [Massive (formerly Polygon.io) News Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-news-api-phrasing-overlay/)
+- [Massive (formerly Polygon.io) Options Aggregates Api Phrasing Overlay](https://apis.io/overlays/massive-com/massive-com-options-aggregates-api-phrasing-overlay/)
 - …and 39 more published on APIs.io
 
-#### Governance rules (3)
+#### Governance rules (4)
 
 Spectral rulesets for the provider's contracts.
 
+- [Massive (formerly Polygon.io) API Rules](https://apis.io/rules/massive-com/massive-com-rules/)
 - [Massive (formerly Polygon.io) — polygon asyncapi rules](https://apis.io/rules/massive-com/polygon-asyncapi-spectral-rules/)
 - [Massive (formerly Polygon.io) — polygon jsonschema rules](https://apis.io/rules/massive-com/polygon-jsonschema-spectral-rules/)
 - [Massive (formerly Polygon.io) — polygon rules](https://apis.io/rules/massive-com/polygon-rules/)
 
-#### Security (2)
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Massive (formerly Polygon.io) Authentication](https://apis.io/security/massive-com/massive-com-authentication/)
+- [Massive (formerly Polygon.io) Domain Security](https://apis.io/security/massive-com/massive-com-domain-security/)
 - [Polygon Authentication](https://apis.io/security/massive-com/polygon-authentication/)
 - [Polygon Domain Security](https://apis.io/security/massive-com/polygon-domain-security/)
 
@@ -333,10 +339,12 @@ The permissions the API asks for.
 
 - [Polygon Scopes](https://apis.io/scopes/massive-com/polygon-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (3)
 
 Published plans, tiers and prices.
 
+- [Massive (formerly Polygon.io) Plans Pricing](https://apis.io/plans/massive-com/massive-com-plans-pricing/)
+- [Massive (formerly Polygon.io) Price Estimates](https://apis.io/plans/massive-com/massive-com-price-estimates/)
 - [Polygon Plans Pricing](https://apis.io/plans/massive-com/polygon-plans-pricing/)
 
 #### Rate limits (1)
@@ -369,18 +377,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 64.9** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 58.9** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 80.0 |
-| Contract quality | 72.8 |
+| Contract quality | 79.8 |
 | Contract governance | 31.8 |
-| Operational transparency | 44.7 |
-| Developer ergonomics | 79.9 |
-| Access clarity | 52.6 |
+| Operational transparency | 33.3 |
+| Developer ergonomics | 56.1 |
+| Access clarity | 48.9 |
 
-**Agent readiness 59.9** — agent-ready (gated down from agent-native)
+**Agent readiness 58.5** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -393,7 +401,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | derived (partial credit) |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -405,8 +413,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 38.0** — Securities & Market Data
+**Regulatory alignment 32.4** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/massive-com/](https://apis.io/providers/massive-com/).
 
